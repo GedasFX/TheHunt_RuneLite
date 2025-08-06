@@ -1,13 +1,13 @@
-package com.example;
+package com.thehunt;
 
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class ExamplePluginTest
+public class TheHuntPluginTest
 {
 	public static void main(String[] args) throws Exception
 	{
-		ExternalPluginManager.loadBuiltin(ExamplePlugin.class);
+		ExternalPluginManager.loadBuiltin(TheHuntPlugin.class);
 		RuneLite.main(args);
 	}
 }
